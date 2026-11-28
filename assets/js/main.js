@@ -267,8 +267,8 @@
     restoreSelection();
   }
 
-  // GitHub Pages serves static files. Submit visitor forms to the existing Netlify form handler.
-  if (location.hostname === "hopeforpoors00-ai.github.io") {
+  // The GitHub Pages and Vercel sites serve static files. Submit visitor forms to the existing Netlify form handler.
+  if (["hopeforpoors00-ai.github.io", "hopeforpoors.vercel.app"].includes(location.hostname)) {
     document.querySelectorAll("form[data-netlify]").forEach(function (form) {
       form.action = new URL(form.getAttribute("action"), "https://hopeforpoors.org").href;
     });
