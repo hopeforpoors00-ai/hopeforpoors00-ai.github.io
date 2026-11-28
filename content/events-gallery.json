@@ -1,0 +1,215 @@
+{
+  "events": [
+    {
+      "month": "Dec",
+      "year": "2026",
+      "title": "Winter Blanket Drive",
+      "description": "Collecting and distributing blankets and warm clothes to families sleeping in the cold.",
+      "link": "/get-involved#volunteer"
+    },
+    {
+      "month": "Jan",
+      "year": "2027",
+      "title": "Back-to-School Kit Week",
+      "description": "Packing and handing out books, bags and stationery for the new term.",
+      "link": "/get-involved#volunteer"
+    },
+    {
+      "month": "Feb",
+      "year": "2027",
+      "title": "Community Health Camp",
+      "description": "Free check-ups, eye tests and basic medicines with volunteer doctors.",
+      "link": "/get-involved#volunteer"
+    },
+    {
+      "month": "Mar",
+      "year": "2027",
+      "title": "Women’s Skills Showcase",
+      "description": "Celebrating women from our tailoring and crafts training, and selling their work.",
+      "link": "/get-involved#volunteer"
+    }
+  ],
+  "eventPhotos": [],
+  "photos": [
+    {
+      "category": "education",
+      "caption": "Smiles at the learning centre",
+      "image": "/assets/img/sizes/classroom-600x450.webp",
+      "fullImage": "/assets/img/photos/classroom.jpg",
+      "alt": "Smiles at the learning centre",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "food",
+      "caption": "A hot meal at school",
+      "image": "/assets/img/sizes/school-lunch-girls-600x750.webp",
+      "fullImage": "/assets/img/photos/school-lunch-girls.jpg",
+      "alt": "A hot meal at school",
+      "width": 600,
+      "height": 750
+    },
+    {
+      "category": "education",
+      "caption": "Morning class in session",
+      "image": "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=600&h=420&q=72",
+      "fullImage": "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1400&q=72",
+      "alt": "Morning class in session",
+      "width": 600,
+      "height": 420
+    },
+    {
+      "category": "environment",
+      "caption": "Every tree starts this small",
+      "image": "/assets/img/sizes/banana-sapling-600x750.webp",
+      "fullImage": "/assets/img/photos/banana-sapling.jpg",
+      "alt": "Every tree starts this small",
+      "width": 600,
+      "height": 750
+    },
+    {
+      "category": "food",
+      "caption": "Serving from a community kitchen",
+      "image": "/assets/img/sizes/street-kitchen-600x450.webp",
+      "fullImage": "/assets/img/photos/street-kitchen.jpg",
+      "alt": "Serving from a community kitchen",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "community",
+      "caption": "Friends from the neighbourhood",
+      "image": "https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=600&h=750&q=72",
+      "fullImage": "https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=1400&q=72",
+      "alt": "Friends from the neighbourhood",
+      "width": 600,
+      "height": 750
+    },
+    {
+      "category": "health",
+      "caption": "Vaccinations for mothers and babies",
+      "image": "/assets/img/sizes/vaccination-600x450.webp",
+      "fullImage": "/assets/img/photos/vaccination.jpg",
+      "alt": "Vaccinations for mothers and babies",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "education",
+      "caption": "Hands up in class",
+      "image": "/assets/img/sizes/classroom-hands-up-600x450.webp",
+      "fullImage": "/assets/img/photos/classroom-hands-up.jpg",
+      "alt": "Hands up in class",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "community",
+      "caption": "Women meeting as a self-help group",
+      "image": "/assets/img/sizes/women-meeting-600x450.webp",
+      "fullImage": "/assets/img/photos/women-meeting.jpg",
+      "alt": "Women meeting as a self-help group",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "food",
+      "caption": "Blankets for winter nights in Delhi",
+      "image": "/assets/img/sizes/blanket-delhi-600x450.webp",
+      "fullImage": "/assets/img/photos/blanket-delhi.jpg",
+      "alt": "Blankets for winter nights in Delhi",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "health",
+      "caption": "Community health workers",
+      "image": "/assets/img/sizes/health-workers-600x450.webp",
+      "fullImage": "/assets/img/photos/health-workers.jpg",
+      "alt": "Community health workers",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "environment",
+      "caption": "A sapling, freshly planted",
+      "image": "/assets/img/sizes/sapling-planted-600x600.webp",
+      "fullImage": "/assets/img/photos/sapling-planted.jpg",
+      "alt": "A sapling, freshly planted",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "category": "community",
+      "caption": "Together is how we grow",
+      "image": "/assets/img/sizes/women-smiling-600x465.webp",
+      "fullImage": "/assets/img/photos/women-smiling.jpg",
+      "alt": "Together is how we grow",
+      "width": 600,
+      "height": 465
+    },
+    {
+      "category": "education",
+      "caption": "The day begins with a prayer",
+      "image": "/assets/img/sizes/anganwadi-prayer-600x450.webp",
+      "fullImage": "/assets/img/photos/anganwadi-prayer.jpg",
+      "alt": "The day begins with a prayer",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "community",
+      "caption": "Learning tailoring skills",
+      "image": "/assets/img/sizes/women-sewing-600x525.webp",
+      "fullImage": "/assets/img/photos/women-sewing.jpg",
+      "alt": "Learning tailoring skills",
+      "width": 600,
+      "height": 525
+    },
+    {
+      "category": "food",
+      "caption": "Lunchtime",
+      "image": "/assets/img/sizes/school-lunch-boy-600x450.webp",
+      "fullImage": "/assets/img/photos/school-lunch-boy.jpg",
+      "alt": "Lunchtime",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "community",
+      "caption": "Families on the road home",
+      "image": "/assets/img/sizes/family-cart-600x450.webp",
+      "fullImage": "/assets/img/photos/family-cart.jpg",
+      "alt": "Families on the road home",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "category": "education",
+      "caption": "New clothes for little ones",
+      "image": "/assets/img/sizes/anganwadi-clothes-600x525.webp",
+      "fullImage": "/assets/img/photos/anganwadi-clothes.jpg",
+      "alt": "New clothes for little ones",
+      "width": 600,
+      "height": 525
+    },
+    {
+      "category": "community",
+      "caption": "Curious and hopeful",
+      "image": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=600&h=750&q=72",
+      "fullImage": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1400&q=72",
+      "alt": "Curious and hopeful",
+      "width": 600,
+      "height": 750
+    },
+    {
+      "category": "community",
+      "caption": "Women at work in a tea garden",
+      "image": "/assets/img/sizes/tea-garden-women-600x450.webp",
+      "fullImage": "/assets/img/photos/tea-garden-women.jpg",
+      "alt": "Women at work in a tea garden",
+      "width": 600,
+      "height": 450
+    }
+  ]
+}
